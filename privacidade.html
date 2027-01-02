@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Política de privacidade do Nankin</title>
+    <link rel="icon" href="icon.svg" type="image/svg+xml" />
+    <style>
+      :root { color-scheme: light dark; --ink: #14202b; --soft: #4a5a68; --paper: #fff; --hair: #d5dde4; --link: #0b5c6b; }
+      @media (prefers-color-scheme: dark) { :root { --ink: #eceff3; --soft: #a9b4c0; --paper: #0c0d11; --hair: #2c323b; --link: #7fd0e2; } }
+      body { max-width: 42rem; margin: 0 auto; padding: 24px 20px 64px; background: var(--paper); color: var(--ink); font: 17px/1.55 system-ui, sans-serif; overflow-wrap: break-word; }
+      h1 { font-size: 1.7rem; line-height: 1.2; margin: 0 0 8px; }
+      h2 { font-size: 1.2rem; line-height: 1.3; margin: 32px 0 8px; padding-top: 20px; border-top: 1px solid var(--hair); }
+      p, ul, ol { margin: 0 0 12px; }
+      ul, ol { padding-left: 22px; }
+      li { margin-bottom: 6px; }
+      a { color: var(--link); text-underline-offset: 3px; }
+      .soft { color: var(--soft); }
+    </style>
+  </head>
+  <body>
+    <h1>Política de privacidade do Nankin</h1>
+    <p class="soft">Vale desde 1º de janeiro de 2027.</p>
+    <p>O Nankin organiza a sua coleção de quadrinhos e livros. Ele não pede cadastro, não tem anúncios, não mede o seu uso e não vende nem repassa os seus dados. Quem fez o app não tem um lugar onde a sua coleção fique guardada, e não consegue vê-la.</p>
+
+    <h2>O que fica no seu celular</h2>
+    <p>A coleção inteira: nomes, números, notas, comentários, o que você leu e quando, estantes, sagas, etiquetas e fotos. Também o seu perfil, se você preencher (foto, nome e frase), e as suas escolhas nos Ajustes. Ela só sai do celular nos casos explicados abaixo.</p>
+    <p>A leitura do código de barras é feita no próprio celular. A leitura da capa e da página de créditos também, a não ser que você ligue a leitura pela internet.</p>
+    <p>Para apagar tudo do celular, apague os dados deste site no navegador. Só tirar o ícone do app pode não apagar a coleção.</p>
+
+    <h2>Google Drive, se você quiser</h2>
+    <p>Você pode guardar cópias no seu próprio Google Drive. Nada vai para lá antes de você se conectar, com um toque nos Ajustes, e dar a permissão na janela do Google. Depois da primeira cópia guardada ou recuperada, enquanto a permissão dessa vez durar, o app pode copiar sozinho as mudanças que você fizer. Quando ela vence, ele pede um toque seu.</p>
+    <ul>
+      <li><strong>O que a cópia tem:</strong> a sua coleção inteira, com dados, notas, comentários, leituras, estantes, sagas, etiquetas e fotos, e o seu perfil. Também um número sorteado para esta instalação do app, a data da cópia e a quantidade de itens.</li>
+      <li><strong>O que o app enxerga no seu Drive:</strong> só os arquivos que ele mesmo criou, na pasta Nankin. A permissão pedida (<code>drive.file</code>) não mostra os seus outros arquivos.</li>
+      <li><strong>Para que ele usa isso:</strong> só para guardar, listar e recuperar as suas cópias, e para mandar para a lixeira do Drive as cópias antigas deste celular e as imagens que nenhuma cópia usa mais.</li>
+      <li><strong>Por onde passa:</strong> direto entre o seu celular e o Google. O app não recebe o seu nome, o seu e-mail nem a sua senha. A chave que o Google dá dura pouco e fica só na memória do app aberto.</li>
+    </ul>
+    <p>Para a janela do Google abrir na hora do toque, o app carrega antes um programa do Google, de accounts.google.com: quando você abre os Ajustes e, se você já guardou ou recuperou uma cópia do Drive, quando há mudanças para copiar. Com isso, o Google recebe o seu endereço de internet (IP), como em qualquer site que usa o login dele.</p>
+    <p><strong>Para apagar as cópias:</strong> abra o Google Drive, apague a pasta Nankin e esvazie a lixeira.</p>
+    <p><strong>Para tirar a permissão:</strong> abra <a href="https://myaccount.google.com/connections">as conexões da sua Conta do Google</a>, escolha Nankin e remova o acesso. As cópias que já estão no Drive continuam lá até você apagar.</p>
+    <p>O uso e a transferência, pelo Nankin, das informações recebidas das APIs do Google seguem a <a href="https://developers.google.com/terms/api-services-user-data-policy">Política de Dados do Usuário dos Serviços de API do Google</a>, incluindo os requisitos de Uso Limitado. Esses dados não vão para mais ninguém, não servem para anúncios, não treinam inteligência artificial e não são lidos por pessoas.</p>
+    <p lang="en" class="soft">Nankin's use and transfer to any other app of information received from Google APIs will adhere to the Google API Services User Data Policy, including the Limited Use requirements.</p>
+
+    <h2>Busca pelo código de barras</h2>
+    <p>Quando você adiciona um item com um código que começa com 978 ou 979 (o ISBN), o app envia esse número, e nada mais da coleção, para dois serviços públicos:</p>
+    <ul>
+      <li><a href="https://brasilapi.com.br/">BrasilAPI</a>, para achar nome, editora e autores;</li>
+      <li><a href="https://openlibrary.org/">Open Library</a>, do Internet Archive, para os mesmos dados e a imagem da capa.</li>
+    </ul>
+    <p>Os outros códigos de barras não são enviados.</p>
+
+    <h2>Curiosidades da Wikipédia, se você quiser</h2>
+    <p>Na tela Explorar, em Curiosidades, você pode ligar a Wikipédia. Nada é enviado antes disso, e você desliga no mesmo lugar. Quando está ligada e você abre Curiosidades, o app envia à <a href="https://pt.wikipedia.org/">Wikipédia em português</a>, da Fundação Wikimedia, só o nome da série, do livro ou do personagem que está na tela. O resto da coleção não vai.</p>
+    <p>A resposta fica guardada neste celular por até três meses, para não perguntar de novo. Ela não entra nas suas cópias. O que a Fundação faz com os dados técnicos da visita está na <a href="https://foundation.wikimedia.org/wiki/Policy:Privacy_policy">política de privacidade dela</a>.</p>
+
+    <h2>Leitura de fotos pela internet, só por convite</h2>
+    <p>Ela só funciona para quem recebeu um link de convite e tocou em Ligar. Você pode desligar nos Ajustes. Quando está ligada e há internet:</p>
+    <ul>
+      <li>a foto da capa de um item novo, ou a da página de créditos, já recortada e diminuída, vai para um serviço do Nankin que roda na Cloudflare. Ela vai sem o lugar e a data em que foi tirada. O código do convite vai junto;</li>
+      <li>um programa de inteligência artificial da própria Cloudflare lê a foto e devolve o texto, como o nome e os autores;</li>
+      <li>o serviço não guarda a foto nem o que foi lido. Ele guarda só quantas leituras cada convite fez no dia, para respeitar um limite;</li>
+      <li>a Cloudflare <a href="https://developers.cloudflare.com/workers-ai/platform/data-usage/">declara</a> que não guarda o que essa leitura recebe e devolve, salvo por obrigação legal ou de segurança, e que não usa isso para treinar inteligência artificial.</li>
+    </ul>
+    <p>Nada que vem do seu Google Drive é enviado para esse serviço.</p>
+
+    <h2>Cópia em arquivo</h2>
+    <p>Em "Fazer cópia", nos Ajustes, o app monta um arquivo com a coleção inteira e o seu perfil. Ele só vai para onde você escolher guardar ou enviar.</p>
+
+    <h2>O endereço do app</h2>
+    <p>O app fica hospedado no GitHub Pages. Como todo site, o GitHub, e também cada serviço citado acima quando é usado, recebe o endereço de internet (IP) do seu aparelho e dados técnicos do navegador. O que cada um faz com isso está na política dele.</p>
+
+    <h2>Mudanças e contato</h2>
+    <p>Se o app passar a usar os dados de outro jeito, esta página muda antes, com uma nova data no topo.</p>
+    <p>Para falar com quem fez o app, use o e-mail que aparece na tela de login do Google, ao tocar no nome Nankin.</p>
+    <p><a href="./">Abrir o Nankin</a></p>
+  </body>
+</html>

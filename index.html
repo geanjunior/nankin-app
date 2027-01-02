@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFFFFF" />
+    <meta name="robots" content="noindex" />
+    <!-- the dark look is dark from the first instant, the status bar too: the app only puts it on once it has loaded.
+         After the theme-color, which it changes; the colour is the --night of src/looks/noturno.css -->
+    <script>
+      try {
+        if (localStorage.getItem("nankin-look") === "noturno") {
+          document.documentElement.dataset.look = "noturno";
+          document.querySelector('meta[name="theme-color"]').content = "#0c0d11";
+        }
+      } catch {}
+      // The first colour of an opening, when one will play: the same question as mayPlay in src/opening/choice.ts.
+      try {
+        if (
+          localStorage.getItem("nankin-opening") !== "nenhuma" && performance.getEntriesByType("navigation")[0]?.type === "navigate" &&
+          (history.state?.at ?? "cases") === "cases" && !location.hash.startsWith("#convite=") &&
+          !document.hidden && !matchMedia("(prefers-reduced-motion: reduce)").matches
+        ) {
+          document.documentElement.dataset.opening = "";
+          const bar = document.querySelector('meta[name="theme-color"]');
+          bar.dataset.after = bar.content;
+          bar.content = "#1F7F86";
+        }
+      } catch {}
+    </script>
+    <style>html[data-opening],html[data-opening] body{background:#1f7f86!important}</style>
+    <title>Nankin</title>
+    <link rel="icon" href="/nankin-app/icon.svg" type="image/svg+xml" />
+    <link rel="apple-touch-icon" href="/nankin-app/icon-192.png" />
+    <script type="module" crossorigin src="/nankin-app/assets/index-sNWx6RKb.js"></script>
+    <link rel="stylesheet" crossorigin href="/nankin-app/assets/index-CB6RrdC7.css">
+  <link rel="manifest" href="/nankin-app/manifest.webmanifest"></head>
+  <body>
+    <div id="app"></div>
+  </body>
+</html>
